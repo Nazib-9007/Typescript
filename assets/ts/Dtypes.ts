@@ -1,25 +1,34 @@
-//boolean data type
-let isActive: boolean = true;
-let hasPermission: boolean = false
-console.log(`Permission: ${hasPermission}, then your account is ${isActive}`);
+//string datatype
+let username: string = "John Doe";
+console.log(username);
 
-//Number data type
-let decimal: number = 6;
-let hex: number = 0xf00d;
-console.log(`Decimal number: ${decimal} and Hex number: ${hex}`);
+//number datatype
+let id: number = 25;
+console.log(id);
 
-//string data type
-let color: string = "Black";
-let fullName: string = 'John Doe';
-console.log(`Full name: ${fullName} and favorite color: ${color}`);
+//boolean datatype
+let isStudent: boolean = true;
+console.log(isStudent);
+let course = "INNS";
+console.log(course);
 
-//BigInt
-const hugeNumber = BigInt(9007199254740991);
-console.log(`Huge number: ${hugeNumber}`);
+//any and unknown types...
+//But any is most risky to use in program..
+let data: any = "John Doe";
+data = 25;
+data = true;
+console.log(data);
 
-//Symbol type
-const uniqueKey: symbol = Symbol('description');
-const obj = {
-  [uniqueKey]: 'This is a unique property'
-};
-console.log(obj[uniqueKey]);
+let value: any = "typescript";
+value = 25
+// console.log(value.toUpperCase());
+
+//Unknown data type
+//first check data type then perform operation...
+
+let userName: unknown = "alice"
+//print(userName.toUpperCase())// error cos no type check
+
+if (typeof userName === "string"){
+    console.log(userName.toUpperCase())
+}
