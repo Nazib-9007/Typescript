@@ -1,8 +1,8 @@
 {
     "compilerOptions":{
         "target": "esnext",
-        "outDir":"assets/js",
-        "rootDir": "assets/ts",
+        "outDir":"assets/Js",
+        "rootDir": "assets/Ts",
         "noEmitOnError": true,
         "moduleDetection": "force"
     }

@@ -32,3 +32,14 @@ let userName: unknown = "alice"
 if (typeof userName === "string"){
     console.log(userName.toUpperCase())
 }
+type User = {
+    id: number,
+    userName: string,
+    city: string
+}
+let Person : User = {
+    id: 25,
+    userName: "John Doe",
+    city: "Dhaka"
+}
+console.log(`User name is: ${Person.userName} and userId is ${Person.id}`)
