@@ -20,26 +20,48 @@ data = true;
 console.log(data);
 
 let value: any = "typescript";
-value = 25
+value = 25;
 // console.log(value.toUpperCase());
 
 //Unknown data type
 //first check data type then perform operation...
 
-let userName: unknown = "alice"
+let userName: unknown = "alice";
 //print(userName.toUpperCase())// error cos no type check
 
-if (typeof userName === "string"){
-    console.log(userName.toUpperCase())
+if (typeof userName === "string") {
+  console.log(userName.toUpperCase());
 }
 type User = {
-    id: number,
-    userName: string,
-    city: string
+  id: number;
+  userName: string;
+  city: string;
+};
+let Person: User = {
+  id: 25,
+  userName: "John Doe",
+  city: "Dhaka",
+};
+console.log(`User name is: ${Person.userName} and userId is ${Person.id}`);
+
+interface AppBild {
+  appName: string;
+  version: string;
+  debug: boolean;
+  portNumber: number;
+  dataBase: Database;
+  features: Features;
 }
-let Person : User = {
-    id: 25,
-    userName: "John Doe",
-    city: "Dhaka"
+
+type Database = {
+  dbName: string;
+  host: string;
+  userName: string;
+  port: number;
+  password: string;
+};
+
+type Features = {
+  registration: string;
+  colorMode: boolean;
 }
-console.log(`User name is: ${Person.userName} and userId is ${Person.id}`)
